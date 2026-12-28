@@ -1,32 +1,20 @@
 {
-  "id": "e19000fd-d321-4fdf-9021-27773fc444d5",
-  "name": "ALProject1",
-  "publisher": "PartnerHelper",
+  "id": "024738ac-87e1-4748-ac69-89986ce7cf8f",
+  "name": "AL Juniors Test",
+  "publisher": "Juniors",
   "version": "1.0.0.0",
-  "brief": "",
-  "description": "",
-  "privacyStatement": "",
-  "EULA": "",
-  "help": "",
-  "url": "",
-  "logo": "",
+  "brief": "Proyecto independiente de AL Juniors Test.",
+  "description": "Base para las implementaciones de AL Juniors Test.",
+  "target": "Cloud",
+  "platform": "29.0.0.0",
+  "application": "29.2.0.0",
+  "runtime": "18.0",
   "dependencies": [],
-  "screenshots": [],
-  "platform": "1.0.0.0",
-  "application": "29.0.0.0",
   "idRanges": [
     {
-      "from": 50100,
-      "to": 50149
+      "from": 50200,
+      "to": 50249
     }
   ],
-  "resourceExposurePolicy": {
-    "allowDebugging": true,
-    "allowDownloadingSource": true,
-    "includeSourceInSymbolFile": true
-  },
-  "runtime": "18.0",
-  "features": [
-    "NoImplicitWith"
-  ]
+  "features": ["NoImplicitWith"]
 }
