@@ -1,0 +1,11 @@
+# Símbolos descargados y salida de compilación
+.alpackages/
+.alcache/
+.altestrunner/
+.snapshots/
+.output/
+*.app
+rad.json
+*.g.xlf
+*.flf
+*.bclicense
